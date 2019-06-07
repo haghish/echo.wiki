@@ -1,14 +1,38 @@
+Introduction
+============
+
+The __echo__ package is a tutorial repository for documenting 
+and hosting Stata package on GitHub. ...
+
+Installation
+------------
+
+To install the package, first install __github__ module. If 
+[github](https://github.com/haghish/github) is not installed, 
+type the following command:
+
+    . net install github, from("https://haghish.github.io/github/")
+
+Next, install the latest stable release of the __echo__ repository:
+
+    . github install haghish/echo, stable
+
 Documentation files
--------------------
+===================
 
 This Wiki includes the following help files:
 
-- __[[echo]]__
-- __[[...]]__ ... 
+- [[echo]]
 
+Tutorial
+========
 
-### Updating the documentation
+write about the package usuage ... 
 
-To update the documentation, edit the documentation source within the script files in Markdown format. Next, extract the Markdown files using [`markdoc`](https://github.com/haghish/markdoc) software. 
-
-- [[echo]] source documentation is located in [_echo.ado_](https://github.com/haghish/echo/blob/master/echo.ado)
+Author
+======
+		
+E. F. Haghish  
+University of Göttingen  
+haghish@med.uni-goettingen.de  
+https://github.com/haghish 
